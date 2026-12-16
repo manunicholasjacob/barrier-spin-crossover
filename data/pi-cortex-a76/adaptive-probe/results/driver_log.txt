@@ -1,0 +1,362 @@
+[2026-12-05T00:18:36Z] cmd: taskset -c 0-3 /home/manu/llm/llama.cpp/build/bin/llama-bench -m /home/manu/expq/jobs/80_IWAPT_adaptive_spin/model/qwen0.5b-q4km.gguf -p 128 -n 128 -t 4 -r 1 -o jsonl ; threshold 0.5 ; adaptive sc 0/100000 ; seed 20261204 ; model_mode published_refetched
+[2026-12-05T00:18:36Z] pass 1 cell 01 B_hog2 adaptive: cool wait 0 s, temp 47.4
+[2026-12-05T00:18:50Z] p1_c01_B_hog2_adaptive_r1 ok sc=0 probe=2.00 tg=20.05 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:19:06Z] p1_c01_B_hog2_adaptive_r2 ok sc=0 probe=2.00 tg=20.42 wall=12.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:19:22Z] p1_c01_B_hog2_adaptive_r3 ok sc=0 probe=2.00 tg=20.01 wall=12.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:19:37Z] p1_c01_B_hog2_adaptive_r4 ok sc=0 probe=2.00 tg=20.87 wall=12.3 thr=0x0 clk=2400/2400
+[2026-12-05T00:19:53Z] p1_c01_B_hog2_adaptive_r5 ok sc=0 probe=2.00 tg=20.75 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:19:55Z] pass 1 cell 02 C_intermittent adaptive: cool wait 0 s, temp 54.0
+[2026-12-05T00:20:05Z] p1_c02_C_intermittent_adaptive_r1 ok sc=100000 probe=0.00 tg=26.56 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:20:18Z] p1_c02_C_intermittent_adaptive_r2 ok sc=100000 probe=0.30 tg=26.75 wall=9.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:20:33Z] p1_c02_C_intermittent_adaptive_r3 ok sc=100000 probe=0.00 tg=17.41 wall=11.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:20:47Z] p1_c02_C_intermittent_adaptive_r4 ok sc=100000 probe=0.40 tg=16.18 wall=11.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:21:02Z] p1_c02_C_intermittent_adaptive_r5 ok sc=100000 probe=0.00 tg=16.57 wall=11.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:21:04Z] pass 1 cell 03 C_intermittent sc300000: cool wait 0 s, temp 52.35
+[2026-12-05T00:21:17Z] p1_c03_C_intermittent_sc300000_r1 ok sc=300000 probe=1.00 tg=14.61 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:21:32Z] p1_c03_C_intermittent_sc300000_r2 ok sc=300000 probe=1.00 tg=19.08 wall=11.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:21:48Z] p1_c03_C_intermittent_sc300000_r3 ok sc=300000 probe=1.00 tg=14.6 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:22:03Z] p1_c03_C_intermittent_sc300000_r4 ok sc=300000 probe=1.00 tg=14.58 wall=12.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:22:19Z] p1_c03_C_intermittent_sc300000_r5 ok sc=300000 probe=1.00 tg=14.57 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T00:22:21Z] pass 1 cell 04 B_hog2 sc1000000: cool wait 0 s, temp 52.9
+[2026-12-05T00:23:55Z] p1_c04_B_hog2_sc1000000_r1 ok sc=1000000 probe=2.00 tg=1.53 wall=91.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:25:29Z] p1_c04_B_hog2_sc1000000_r2 ok sc=1000000 probe=2.00 tg=1.53 wall=91.3 thr=0x0 clk=2400/2400
+[2026-12-05T00:27:04Z] p1_c04_B_hog2_sc1000000_r3 ok sc=1000000 probe=2.00 tg=1.53 wall=91.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:28:38Z] p1_c04_B_hog2_sc1000000_r4 ok sc=1000000 probe=2.00 tg=1.54 wall=91.2 thr=0x0 clk=2400/2400
+[2026-12-05T00:30:12Z] p1_c04_B_hog2_sc1000000_r5 ok sc=1000000 probe=2.00 tg=1.54 wall=91.1 thr=0x0 clk=2400/2400
+[2026-12-05T00:30:14Z] pass 1 cell 05 C_intermittent sc1000000: cool wait 0 s, temp 54.55
+[2026-12-05T00:30:29Z] p1_c05_C_intermittent_sc1000000_r1 ok sc=1000000 probe=0.80 tg=13.79 wall=14.3 thr=0x0 clk=2400/2400
+[2026-12-05T00:30:45Z] p1_c05_C_intermittent_sc1000000_r2 ok sc=1000000 probe=0.00 tg=15.2 wall=12.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:31:02Z] p1_c05_C_intermittent_sc1000000_r3 ok sc=1000000 probe=1.00 tg=13.8 wall=13.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:31:18Z] p1_c05_C_intermittent_sc1000000_r4 ok sc=1000000 probe=1.00 tg=13.83 wall=13.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:31:34Z] p1_c05_C_intermittent_sc1000000_r5 ok sc=1000000 probe=0.00 tg=14.45 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T00:31:36Z] pass 1 cell 06 B_hog2 sc10000: cool wait 0 s, temp 52.9
+[2026-12-05T00:31:51Z] p1_c06_B_hog2_sc10000_r1 ok sc=10000 probe=2.00 tg=19.14 wall=12.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:32:07Z] p1_c06_B_hog2_sc10000_r2 ok sc=10000 probe=2.00 tg=19.47 wall=12.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:32:23Z] p1_c06_B_hog2_sc10000_r3 ok sc=10000 probe=2.00 tg=18.89 wall=12.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:32:39Z] p1_c06_B_hog2_sc10000_r4 ok sc=10000 probe=2.00 tg=18.56 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T00:32:55Z] p1_c06_B_hog2_sc10000_r5 ok sc=10000 probe=2.00 tg=18.49 wall=13.1 thr=0x0 clk=2400/2400
+[2026-12-05T00:32:57Z] pass 1 cell 07 A_idle adaptive: cool wait 0 s, temp 56.75
+[2026-12-05T00:33:06Z] p1_c07_A_idle_adaptive_r1 ok sc=100000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:33:18Z] p1_c07_A_idle_adaptive_r2 ok sc=100000 probe=0.00 tg=26.84 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:33:30Z] p1_c07_A_idle_adaptive_r3 ok sc=100000 probe=0.00 tg=26.87 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:33:41Z] p1_c07_A_idle_adaptive_r4 ok sc=100000 probe=0.00 tg=26.86 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:33:53Z] p1_c07_A_idle_adaptive_r5 ok sc=100000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:33:55Z] pass 1 cell 08 C_intermittent sc0: cool wait 0 s, temp 53.45
+[2026-12-05T00:34:06Z] p1_c08_C_intermittent_sc0_r1 ok sc=0 probe=0.20 tg=24.66 wall=10.0 thr=0x0 clk=2400/2400
+[2026-12-05T00:34:18Z] p1_c08_C_intermittent_sc0_r2 ok sc=0 probe=1.00 tg=22.98 wall=9.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:34:31Z] p1_c08_C_intermittent_sc0_r3 ok sc=0 probe=1.10 tg=22.49 wall=9.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:34:44Z] p1_c08_C_intermittent_sc0_r4 ok sc=0 probe=0.90 tg=24.24 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:34:56Z] p1_c08_C_intermittent_sc0_r5 ok sc=0 probe=1.00 tg=22.35 wall=9.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:34:58Z] pass 1 cell 09 A_idle sc300000: cool wait 0 s, temp 53.45
+[2026-12-05T00:35:08Z] p1_c09_A_idle_sc300000_r1 ok sc=300000 probe=0.00 tg=26.94 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:35:19Z] p1_c09_A_idle_sc300000_r2 ok sc=300000 probe=0.00 tg=26.88 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:35:31Z] p1_c09_A_idle_sc300000_r3 ok sc=300000 probe=0.00 tg=26.87 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:35:42Z] p1_c09_A_idle_sc300000_r4 ok sc=300000 probe=0.00 tg=26.81 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:35:54Z] p1_c09_A_idle_sc300000_r5 ok sc=300000 probe=0.00 tg=26.87 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:35:56Z] pass 1 cell 10 A_idle sc1000000: cool wait 0 s, temp 52.9
+[2026-12-05T00:36:05Z] p1_c10_A_idle_sc1000000_r1 ok sc=1000000 probe=0.00 tg=26.93 wall=8.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:36:17Z] p1_c10_A_idle_sc1000000_r2 ok sc=1000000 probe=0.00 tg=26.91 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:36:28Z] p1_c10_A_idle_sc1000000_r3 ok sc=1000000 probe=0.10 tg=26.93 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:36:40Z] p1_c10_A_idle_sc1000000_r4 ok sc=1000000 probe=0.00 tg=26.94 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:36:51Z] p1_c10_A_idle_sc1000000_r5 ok sc=1000000 probe=0.00 tg=26.93 wall=8.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:36:53Z] pass 1 cell 11 A_idle sc10000: cool wait 0 s, temp 52.9
+[2026-12-05T00:37:03Z] p1_c11_A_idle_sc10000_r1 ok sc=10000 probe=0.10 tg=26.12 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:37:15Z] p1_c11_A_idle_sc10000_r2 ok sc=10000 probe=0.00 tg=26.32 wall=8.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:37:26Z] p1_c11_A_idle_sc10000_r3 ok sc=10000 probe=0.10 tg=26.32 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:37:38Z] p1_c11_A_idle_sc10000_r4 ok sc=10000 probe=0.00 tg=26.12 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:37:49Z] p1_c11_A_idle_sc10000_r5 ok sc=10000 probe=0.00 tg=26.18 wall=8.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:37:51Z] pass 1 cell 12 B_hog2 sc0: cool wait 0 s, temp 52.35
+[2026-12-05T00:38:06Z] p1_c12_B_hog2_sc0_r1 ok sc=0 probe=2.00 tg=20.31 wall=12.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:38:21Z] p1_c12_B_hog2_sc0_r2 ok sc=0 probe=2.00 tg=20.15 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:38:37Z] p1_c12_B_hog2_sc0_r3 ok sc=0 probe=2.00 tg=20.43 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:38:53Z] p1_c12_B_hog2_sc0_r4 ok sc=0 probe=2.00 tg=20.1 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:39:08Z] p1_c12_B_hog2_sc0_r5 ok sc=0 probe=2.00 tg=20.5 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:39:10Z] pass 1 cell 13 A_idle sc0: cool wait 0 s, temp 56.2
+[2026-12-05T00:39:20Z] p1_c13_A_idle_sc0_r1 ok sc=0 probe=0.00 tg=24.86 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:39:32Z] p1_c13_A_idle_sc0_r2 ok sc=0 probe=0.00 tg=24.82 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:39:44Z] p1_c13_A_idle_sc0_r3 ok sc=0 probe=0.00 tg=24.88 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:39:56Z] p1_c13_A_idle_sc0_r4 ok sc=0 probe=0.00 tg=24.92 wall=8.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:40:07Z] p1_c13_A_idle_sc0_r5 ok sc=0 probe=0.00 tg=24.88 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:40:09Z] pass 1 cell 14 B_hog2 sc300000: cool wait 0 s, temp 52.35
+[2026-12-05T00:40:48Z] p1_c14_B_hog2_sc300000_r1 ok sc=300000 probe=2.00 tg=4.32 wall=36.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:41:28Z] p1_c14_B_hog2_sc300000_r2 ok sc=300000 probe=2.00 tg=4.27 wall=36.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:42:07Z] p1_c14_B_hog2_sc300000_r3 ok sc=300000 probe=2.00 tg=4.28 wall=36.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:42:47Z] p1_c14_B_hog2_sc300000_r4 ok sc=300000 probe=2.00 tg=4.31 wall=36.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:43:26Z] p1_c14_B_hog2_sc300000_r5 ok sc=300000 probe=2.00 tg=4.31 wall=36.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:43:28Z] pass 1 cell 15 C_intermittent sc10000: cool wait 0 s, temp 55.65
+[2026-12-05T00:43:39Z] p1_c15_C_intermittent_sc10000_r1 ok sc=10000 probe=0.60 tg=25.85 wall=9.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:43:52Z] p1_c15_C_intermittent_sc10000_r2 ok sc=10000 probe=0.00 tg=23.78 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:44:05Z] p1_c15_C_intermittent_sc10000_r3 ok sc=10000 probe=0.40 tg=25.88 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:44:18Z] p1_c15_C_intermittent_sc10000_r4 ok sc=10000 probe=0.00 tg=21.95 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:44:31Z] p1_c15_C_intermittent_sc10000_r5 ok sc=10000 probe=0.00 tg=22.77 wall=10.1 thr=0x0 clk=2400/2400
+[2026-12-05T00:44:33Z] pass 2 cell 01 C_intermittent sc1000000: cool wait 0 s, temp 52.9
+[2026-12-05T00:44:46Z] p2_c01_C_intermittent_sc1000000_r1 ok sc=1000000 probe=0.00 tg=16.52 wall=12.3 thr=0x0 clk=2400/2400
+[2026-12-05T00:45:00Z] p2_c01_C_intermittent_sc1000000_r2 ok sc=1000000 probe=0.00 tg=26.92 wall=10.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:45:15Z] p2_c01_C_intermittent_sc1000000_r3 ok sc=1000000 probe=0.00 tg=16.59 wall=12.3 thr=0x0 clk=2400/2400
+[2026-12-05T00:45:29Z] p2_c01_C_intermittent_sc1000000_r4 ok sc=1000000 probe=0.00 tg=26.91 wall=10.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:45:45Z] p2_c01_C_intermittent_sc1000000_r5 ok sc=1000000 probe=1.00 tg=13.85 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T00:45:47Z] pass 2 cell 02 C_intermittent adaptive: cool wait 0 s, temp 52.35
+[2026-12-05T00:45:57Z] p2_c02_C_intermittent_adaptive_r1 ok sc=0 probe=1.00 tg=23.28 wall=9.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:46:11Z] p2_c02_C_intermittent_adaptive_r2 ok sc=100000 probe=0.00 tg=22.28 wall=10.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:46:24Z] p2_c02_C_intermittent_adaptive_r3 ok sc=100000 probe=0.00 tg=26.59 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:46:37Z] p2_c02_C_intermittent_adaptive_r4 ok sc=100000 probe=0.00 tg=23.61 wall=10.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:46:50Z] p2_c02_C_intermittent_adaptive_r5 ok sc=100000 probe=0.00 tg=25.95 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:46:52Z] pass 2 cell 03 A_idle sc0: cool wait 0 s, temp 53.45
+[2026-12-05T00:47:02Z] p2_c03_A_idle_sc0_r1 ok sc=0 probe=0.00 tg=24.82 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:47:14Z] p2_c03_A_idle_sc0_r2 ok sc=0 probe=0.00 tg=24.84 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:47:26Z] p2_c03_A_idle_sc0_r3 ok sc=0 probe=0.00 tg=24.83 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:47:38Z] p2_c03_A_idle_sc0_r4 ok sc=0 probe=0.00 tg=24.84 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:47:50Z] p2_c03_A_idle_sc0_r5 ok sc=0 probe=0.00 tg=24.83 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:47:52Z] pass 2 cell 04 A_idle sc300000: cool wait 0 s, temp 52.35
+[2026-12-05T00:48:01Z] p2_c04_A_idle_sc300000_r1 ok sc=300000 probe=0.00 tg=26.98 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:48:13Z] p2_c04_A_idle_sc300000_r2 ok sc=300000 probe=0.00 tg=26.85 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:48:25Z] p2_c04_A_idle_sc300000_r3 ok sc=300000 probe=0.00 tg=26.84 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:48:36Z] p2_c04_A_idle_sc300000_r4 ok sc=300000 probe=0.00 tg=26.9 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:48:48Z] p2_c04_A_idle_sc300000_r5 ok sc=300000 probe=0.00 tg=26.88 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:48:50Z] pass 2 cell 05 B_hog2 sc300000: cool wait 0 s, temp 51.8
+[2026-12-05T00:49:28Z] p2_c05_B_hog2_sc300000_r1 ok sc=300000 probe=2.10 tg=4.31 wall=36.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:50:08Z] p2_c05_B_hog2_sc300000_r2 ok sc=300000 probe=2.00 tg=4.27 wall=36.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:50:47Z] p2_c05_B_hog2_sc300000_r3 ok sc=300000 probe=2.00 tg=4.27 wall=36.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:51:27Z] p2_c05_B_hog2_sc300000_r4 ok sc=300000 probe=2.00 tg=4.29 wall=36.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:52:07Z] p2_c05_B_hog2_sc300000_r5 ok sc=300000 probe=2.00 tg=4.27 wall=36.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:52:09Z] pass 2 cell 06 C_intermittent sc0: cool wait 0 s, temp 55.1
+[2026-12-05T00:52:20Z] p2_c06_C_intermittent_sc0_r1 ok sc=0 probe=1.00 tg=23.52 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:52:33Z] p2_c06_C_intermittent_sc0_r2 ok sc=0 probe=1.00 tg=23.96 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:52:45Z] p2_c06_C_intermittent_sc0_r3 ok sc=0 probe=0.80 tg=21.6 wall=9.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:52:58Z] p2_c06_C_intermittent_sc0_r4 ok sc=0 probe=0.00 tg=23.33 wall=10.1 thr=0x0 clk=2400/2400
+[2026-12-05T00:53:11Z] p2_c06_C_intermittent_sc0_r5 ok sc=0 probe=0.00 tg=22.0 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T00:53:13Z] pass 2 cell 07 A_idle sc1000000: cool wait 0 s, temp 52.35
+[2026-12-05T00:53:23Z] p2_c07_A_idle_sc1000000_r1 ok sc=1000000 probe=0.00 tg=26.93 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:53:34Z] p2_c07_A_idle_sc1000000_r2 ok sc=1000000 probe=0.00 tg=26.9 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:53:46Z] p2_c07_A_idle_sc1000000_r3 ok sc=1000000 probe=0.00 tg=26.87 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:53:57Z] p2_c07_A_idle_sc1000000_r4 ok sc=1000000 probe=0.00 tg=26.91 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:54:09Z] p2_c07_A_idle_sc1000000_r5 ok sc=1000000 probe=0.10 tg=26.82 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:54:11Z] pass 2 cell 08 B_hog2 adaptive: cool wait 0 s, temp 52.9
+[2026-12-05T00:54:25Z] p2_c08_B_hog2_adaptive_r1 ok sc=0 probe=2.00 tg=20.74 wall=12.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:54:41Z] p2_c08_B_hog2_adaptive_r2 ok sc=0 probe=2.00 tg=20.31 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:54:56Z] p2_c08_B_hog2_adaptive_r3 ok sc=0 probe=2.00 tg=20.39 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:55:12Z] p2_c08_B_hog2_adaptive_r4 ok sc=0 probe=2.00 tg=20.41 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:55:27Z] p2_c08_B_hog2_adaptive_r5 ok sc=0 probe=2.00 tg=20.27 wall=12.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:55:29Z] pass 2 cell 09 A_idle adaptive: cool wait 0 s, temp 56.2
+[2026-12-05T00:55:39Z] p2_c09_A_idle_adaptive_r1 ok sc=100000 probe=0.00 tg=26.84 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:55:50Z] p2_c09_A_idle_adaptive_r2 ok sc=100000 probe=0.00 tg=26.83 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:56:02Z] p2_c09_A_idle_adaptive_r3 ok sc=100000 probe=0.00 tg=26.85 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:56:14Z] p2_c09_A_idle_adaptive_r4 ok sc=100000 probe=0.00 tg=26.84 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:56:25Z] p2_c09_A_idle_adaptive_r5 ok sc=100000 probe=0.00 tg=26.92 wall=8.4 thr=0x0 clk=2400/2400
+[2026-12-05T00:56:27Z] pass 2 cell 10 C_intermittent sc10000: cool wait 0 s, temp 52.35
+[2026-12-05T00:56:38Z] p2_c10_C_intermittent_sc10000_r1 ok sc=10000 probe=0.00 tg=21.34 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T00:56:51Z] p2_c10_C_intermittent_sc10000_r2 ok sc=10000 probe=1.00 tg=22.54 wall=9.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:57:03Z] p2_c10_C_intermittent_sc10000_r3 ok sc=10000 probe=1.00 tg=23.95 wall=9.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:57:16Z] p2_c10_C_intermittent_sc10000_r4 ok sc=10000 probe=1.20 tg=24.24 wall=9.7 thr=0x0 clk=2400/2400
+[2026-12-05T00:57:29Z] p2_c10_C_intermittent_sc10000_r5 ok sc=10000 probe=1.00 tg=22.54 wall=9.6 thr=0x0 clk=2400/2400
+[2026-12-05T00:57:31Z] pass 2 cell 11 B_hog2 sc0: cool wait 0 s, temp 52.35
+[2026-12-05T00:57:45Z] p2_c11_B_hog2_sc0_r1 ok sc=0 probe=2.00 tg=20.55 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:58:01Z] p2_c11_B_hog2_sc0_r2 ok sc=0 probe=2.00 tg=20.27 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:58:16Z] p2_c11_B_hog2_sc0_r3 ok sc=0 probe=2.00 tg=20.55 wall=12.3 thr=0x0 clk=2400/2400
+[2026-12-05T00:58:32Z] p2_c11_B_hog2_sc0_r4 ok sc=0 probe=2.00 tg=20.17 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:58:47Z] p2_c11_B_hog2_sc0_r5 ok sc=0 probe=2.00 tg=20.32 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:58:49Z] pass 2 cell 12 C_intermittent sc300000: cool wait 0 s, temp 56.2
+[2026-12-05T00:59:02Z] p2_c12_C_intermittent_sc300000_r1 ok sc=300000 probe=0.00 tg=15.48 wall=12.3 thr=0x0 clk=2400/2400
+[2026-12-05T00:59:18Z] p2_c12_C_intermittent_sc300000_r2 ok sc=300000 probe=1.10 tg=17.62 wall=12.0 thr=0x0 clk=2400/2400
+[2026-12-05T00:59:33Z] p2_c12_C_intermittent_sc300000_r3 ok sc=300000 probe=0.80 tg=14.62 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T00:59:49Z] p2_c12_C_intermittent_sc300000_r4 ok sc=300000 probe=1.00 tg=14.57 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:00:04Z] p2_c12_C_intermittent_sc300000_r5 ok sc=300000 probe=0.00 tg=14.6 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:00:06Z] pass 2 cell 13 B_hog2 sc10000: cool wait 0 s, temp 51.8
+[2026-12-05T01:00:21Z] p2_c13_B_hog2_sc10000_r1 ok sc=10000 probe=2.00 tg=19.53 wall=12.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:00:37Z] p2_c13_B_hog2_sc10000_r2 ok sc=10000 probe=2.00 tg=18.89 wall=12.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:00:53Z] p2_c13_B_hog2_sc10000_r3 ok sc=10000 probe=2.00 tg=18.88 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:01:09Z] p2_c13_B_hog2_sc10000_r4 ok sc=10000 probe=2.00 tg=19.11 wall=12.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:01:25Z] p2_c13_B_hog2_sc10000_r5 ok sc=10000 probe=2.00 tg=18.85 wall=13.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:01:27Z] pass 2 cell 14 B_hog2 sc1000000: cool wait 0 s, temp 56.2
+[2026-12-05T01:03:01Z] p2_c14_B_hog2_sc1000000_r1 ok sc=1000000 probe=2.00 tg=1.53 wall=91.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:04:36Z] p2_c14_B_hog2_sc1000000_r2 ok sc=1000000 probe=2.00 tg=1.52 wall=91.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:06:10Z] p2_c14_B_hog2_sc1000000_r3 ok sc=1000000 probe=2.00 tg=1.53 wall=91.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:07:44Z] p2_c14_B_hog2_sc1000000_r4 ok sc=1000000 probe=2.00 tg=1.54 wall=91.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:09:19Z] p2_c14_B_hog2_sc1000000_r5 ok sc=1000000 probe=2.00 tg=1.53 wall=91.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:09:21Z] pass 2 cell 15 A_idle sc10000: cool wait 0 s, temp 55.65
+[2026-12-05T01:09:31Z] p2_c15_A_idle_sc10000_r1 ok sc=10000 probe=0.00 tg=26.24 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:09:42Z] p2_c15_A_idle_sc10000_r2 ok sc=10000 probe=0.00 tg=26.22 wall=8.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:09:54Z] p2_c15_A_idle_sc10000_r3 ok sc=10000 probe=0.00 tg=26.13 wall=8.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:10:06Z] p2_c15_A_idle_sc10000_r4 ok sc=10000 probe=0.00 tg=26.13 wall=8.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:10:17Z] p2_c15_A_idle_sc10000_r5 ok sc=10000 probe=0.00 tg=26.12 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:10:19Z] pass 3 cell 01 A_idle sc1000000: cool wait 0 s, temp 53.45
+[2026-12-05T01:10:29Z] p3_c01_A_idle_sc1000000_r1 ok sc=1000000 probe=0.00 tg=26.88 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:10:40Z] p3_c01_A_idle_sc1000000_r2 ok sc=1000000 probe=0.00 tg=26.92 wall=8.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:10:52Z] p3_c01_A_idle_sc1000000_r3 ok sc=1000000 probe=0.00 tg=26.9 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:11:03Z] p3_c01_A_idle_sc1000000_r4 ok sc=1000000 probe=0.00 tg=26.92 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:11:15Z] p3_c01_A_idle_sc1000000_r5 ok sc=1000000 probe=0.00 tg=26.82 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:11:17Z] pass 3 cell 02 A_idle sc10000: cool wait 0 s, temp 52.9
+[2026-12-05T01:11:27Z] p3_c02_A_idle_sc10000_r1 ok sc=10000 probe=0.00 tg=26.08 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:11:38Z] p3_c02_A_idle_sc10000_r2 ok sc=10000 probe=0.00 tg=26.13 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:11:50Z] p3_c02_A_idle_sc10000_r3 ok sc=10000 probe=0.00 tg=26.14 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:12:02Z] p3_c02_A_idle_sc10000_r4 ok sc=10000 probe=0.00 tg=26.16 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:12:13Z] p3_c02_A_idle_sc10000_r5 ok sc=10000 probe=0.00 tg=26.13 wall=8.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:12:15Z] pass 3 cell 03 A_idle adaptive: cool wait 0 s, temp 52.9
+[2026-12-05T01:12:25Z] p3_c03_A_idle_adaptive_r1 ok sc=100000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:12:36Z] p3_c03_A_idle_adaptive_r2 ok sc=100000 probe=0.00 tg=26.87 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:12:48Z] p3_c03_A_idle_adaptive_r3 ok sc=100000 probe=0.00 tg=26.94 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:12:59Z] p3_c03_A_idle_adaptive_r4 ok sc=100000 probe=0.00 tg=26.81 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:13:11Z] p3_c03_A_idle_adaptive_r5 ok sc=100000 probe=0.00 tg=26.85 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:13:13Z] pass 3 cell 04 B_hog2 adaptive: cool wait 0 s, temp 52.35
+[2026-12-05T01:13:28Z] p3_c04_B_hog2_adaptive_r1 ok sc=0 probe=2.10 tg=20.19 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:13:43Z] p3_c04_B_hog2_adaptive_r2 ok sc=0 probe=2.00 tg=19.93 wall=12.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:13:59Z] p3_c04_B_hog2_adaptive_r3 ok sc=0 probe=2.00 tg=20.02 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:14:14Z] p3_c04_B_hog2_adaptive_r4 ok sc=0 probe=2.00 tg=20.25 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:14:30Z] p3_c04_B_hog2_adaptive_r5 ok sc=0 probe=2.00 tg=20.43 wall=12.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:14:32Z] pass 3 cell 05 C_intermittent sc300000: cool wait 0 s, temp 55.1
+[2026-12-05T01:14:46Z] p3_c05_C_intermittent_sc300000_r1 ok sc=300000 probe=1.00 tg=14.56 wall=13.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:15:02Z] p3_c05_C_intermittent_sc300000_r2 ok sc=300000 probe=1.10 tg=14.6 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:15:17Z] p3_c05_C_intermittent_sc300000_r3 ok sc=300000 probe=1.00 tg=14.54 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:15:33Z] p3_c05_C_intermittent_sc300000_r4 ok sc=300000 probe=1.00 tg=14.58 wall=13.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:15:49Z] p3_c05_C_intermittent_sc300000_r5 ok sc=300000 probe=1.00 tg=16.36 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:15:51Z] pass 3 cell 06 A_idle sc300000: cool wait 0 s, temp 52.9
+[2026-12-05T01:16:00Z] p3_c06_A_idle_sc300000_r1 ok sc=300000 probe=0.00 tg=26.83 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:16:12Z] p3_c06_A_idle_sc300000_r2 ok sc=300000 probe=0.00 tg=26.87 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:16:24Z] p3_c06_A_idle_sc300000_r3 ok sc=300000 probe=0.00 tg=26.94 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:16:35Z] p3_c06_A_idle_sc300000_r4 ok sc=300000 probe=0.00 tg=26.93 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:16:47Z] p3_c06_A_idle_sc300000_r5 ok sc=300000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:16:49Z] pass 3 cell 07 C_intermittent sc0: cool wait 0 s, temp 53.45
+[2026-12-05T01:17:00Z] p3_c07_C_intermittent_sc0_r1 ok sc=0 probe=0.00 tg=24.01 wall=10.2 thr=0x0 clk=2400/2400
+[2026-12-05T01:17:13Z] p3_c07_C_intermittent_sc0_r2 ok sc=0 probe=1.00 tg=23.87 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:17:26Z] p3_c07_C_intermittent_sc0_r3 ok sc=0 probe=0.10 tg=22.91 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:17:38Z] p3_c07_C_intermittent_sc0_r4 ok sc=0 probe=1.00 tg=22.33 wall=9.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:17:51Z] p3_c07_C_intermittent_sc0_r5 ok sc=0 probe=0.00 tg=24.49 wall=10.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:17:53Z] pass 3 cell 08 A_idle sc0: cool wait 0 s, temp 52.35
+[2026-12-05T01:18:03Z] p3_c08_A_idle_sc0_r1 ok sc=0 probe=0.00 tg=24.87 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:18:15Z] p3_c08_A_idle_sc0_r2 ok sc=0 probe=0.00 tg=24.86 wall=9.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:18:27Z] p3_c08_A_idle_sc0_r3 ok sc=0 probe=0.00 tg=24.94 wall=8.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:18:39Z] p3_c08_A_idle_sc0_r4 ok sc=0 probe=0.00 tg=24.94 wall=8.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:18:51Z] p3_c08_A_idle_sc0_r5 ok sc=0 probe=0.00 tg=24.94 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:18:53Z] pass 3 cell 09 B_hog2 sc0: cool wait 0 s, temp 51.8
+[2026-12-05T01:19:07Z] p3_c09_B_hog2_sc0_r1 ok sc=0 probe=2.00 tg=20.27 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:19:23Z] p3_c09_B_hog2_sc0_r2 ok sc=0 probe=2.00 tg=20.07 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:19:39Z] p3_c09_B_hog2_sc0_r3 ok sc=0 probe=2.00 tg=20.08 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:19:54Z] p3_c09_B_hog2_sc0_r4 ok sc=0 probe=2.00 tg=20.17 wall=12.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:20:10Z] p3_c09_B_hog2_sc0_r5 ok sc=0 probe=2.00 tg=19.76 wall=12.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:20:12Z] pass 3 cell 10 B_hog2 sc1000000: cool wait 0 s, temp 55.1
+[2026-12-05T01:21:45Z] p3_c10_B_hog2_sc1000000_r1 ok sc=1000000 probe=2.00 tg=1.53 wall=91.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:23:21Z] p3_c10_B_hog2_sc1000000_r2 ok sc=1000000 probe=2.00 tg=1.52 wall=92.2 thr=0x0 clk=2400/2400
+[2026-12-05T01:24:55Z] p3_c10_B_hog2_sc1000000_r3 ok sc=1000000 probe=2.00 tg=1.53 wall=91.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:26:29Z] p3_c10_B_hog2_sc1000000_r4 ok sc=1000000 probe=2.00 tg=1.54 wall=91.3 thr=0x0 clk=2400/2400
+[2026-12-05T01:28:04Z] p3_c10_B_hog2_sc1000000_r5 ok sc=1000000 probe=2.00 tg=1.53 wall=91.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:28:06Z] pass 3 cell 11 C_intermittent sc1000000: cool wait 0 s, temp 53.45
+[2026-12-05T01:28:21Z] p3_c11_C_intermittent_sc1000000_r1 ok sc=1000000 probe=1.00 tg=13.86 wall=13.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:28:38Z] p3_c11_C_intermittent_sc1000000_r2 ok sc=1000000 probe=0.80 tg=13.8 wall=14.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:28:53Z] p3_c11_C_intermittent_sc1000000_r3 ok sc=1000000 probe=0.00 tg=18.51 wall=11.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:29:10Z] p3_c11_C_intermittent_sc1000000_r4 ok sc=1000000 probe=1.00 tg=13.81 wall=13.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:29:26Z] p3_c11_C_intermittent_sc1000000_r5 ok sc=1000000 probe=1.00 tg=13.8 wall=13.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:29:28Z] pass 3 cell 12 B_hog2 sc10000: cool wait 0 s, temp 51.8
+[2026-12-05T01:29:43Z] p3_c12_B_hog2_sc10000_r1 ok sc=10000 probe=2.00 tg=19.02 wall=12.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:29:59Z] p3_c12_B_hog2_sc10000_r2 ok sc=10000 probe=2.00 tg=19.3 wall=12.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:30:15Z] p3_c12_B_hog2_sc10000_r3 ok sc=10000 probe=2.00 tg=18.94 wall=13.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:30:31Z] p3_c12_B_hog2_sc10000_r4 ok sc=10000 probe=2.00 tg=19.01 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:30:47Z] p3_c12_B_hog2_sc10000_r5 ok sc=10000 probe=2.20 tg=19.17 wall=12.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:30:49Z] pass 3 cell 13 B_hog2 sc300000: cool wait 0 s, temp 55.65
+[2026-12-05T01:31:27Z] p3_c13_B_hog2_sc300000_r1 ok sc=300000 probe=2.00 tg=4.32 wall=36.3 thr=0x0 clk=2400/2400
+[2026-12-05T01:32:07Z] p3_c13_B_hog2_sc300000_r2 ok sc=300000 probe=2.00 tg=4.3 wall=36.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:32:46Z] p3_c13_B_hog2_sc300000_r3 ok sc=300000 probe=2.00 tg=4.29 wall=36.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:33:26Z] p3_c13_B_hog2_sc300000_r4 ok sc=300000 probe=2.00 tg=4.29 wall=36.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:34:06Z] p3_c13_B_hog2_sc300000_r5 ok sc=300000 probe=2.00 tg=4.21 wall=37.3 thr=0x0 clk=2400/2400
+[2026-12-05T01:34:08Z] pass 3 cell 14 C_intermittent adaptive: cool wait 0 s, temp 55.65
+[2026-12-05T01:34:21Z] p3_c14_C_intermittent_adaptive_r1 ok sc=100000 probe=0.00 tg=17.96 wall=11.3 thr=0x0 clk=2400/2400
+[2026-12-05T01:34:35Z] p3_c14_C_intermittent_adaptive_r2 ok sc=100000 probe=0.00 tg=17.28 wall=11.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:34:50Z] p3_c14_C_intermittent_adaptive_r3 ok sc=100000 probe=0.50 tg=16.16 wall=11.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:35:02Z] p3_c14_C_intermittent_adaptive_r4 ok sc=0 probe=1.00 tg=22.51 wall=9.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:35:16Z] p3_c14_C_intermittent_adaptive_r5 ok sc=100000 probe=0.00 tg=18.44 wall=11.2 thr=0x0 clk=2400/2400
+[2026-12-05T01:35:18Z] pass 3 cell 15 C_intermittent sc10000: cool wait 0 s, temp 52.35
+[2026-12-05T01:35:29Z] p3_c15_C_intermittent_sc10000_r1 ok sc=10000 probe=1.00 tg=24.55 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:35:42Z] p3_c15_C_intermittent_sc10000_r2 ok sc=10000 probe=0.00 tg=22.88 wall=10.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:35:55Z] p3_c15_C_intermittent_sc10000_r3 ok sc=10000 probe=0.70 tg=20.73 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:36:08Z] p3_c15_C_intermittent_sc10000_r4 ok sc=10000 probe=0.00 tg=24.17 wall=10.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:36:21Z] p3_c15_C_intermittent_sc10000_r5 ok sc=10000 probe=0.00 tg=22.81 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:36:23Z] pass 4 cell 01 A_idle sc1000000: cool wait 0 s, temp 53.45
+[2026-12-05T01:36:33Z] p4_c01_A_idle_sc1000000_r1 ok sc=1000000 probe=0.00 tg=26.92 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:36:44Z] p4_c01_A_idle_sc1000000_r2 ok sc=1000000 probe=0.00 tg=26.93 wall=8.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:36:56Z] p4_c01_A_idle_sc1000000_r3 ok sc=1000000 probe=0.00 tg=26.87 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:37:07Z] p4_c01_A_idle_sc1000000_r4 ok sc=1000000 probe=0.00 tg=26.93 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:37:19Z] p4_c01_A_idle_sc1000000_r5 ok sc=1000000 probe=0.00 tg=26.95 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:37:21Z] pass 4 cell 02 B_hog2 sc300000: cool wait 0 s, temp 51.8
+[2026-12-05T01:38:00Z] p4_c02_B_hog2_sc300000_r1 ok sc=300000 probe=2.00 tg=4.25 wall=36.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:38:39Z] p4_c02_B_hog2_sc300000_r2 ok sc=300000 probe=2.00 tg=4.28 wall=36.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:39:19Z] p4_c02_B_hog2_sc300000_r3 ok sc=300000 probe=2.00 tg=4.27 wall=36.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:39:59Z] p4_c02_B_hog2_sc300000_r4 ok sc=300000 probe=2.00 tg=4.26 wall=36.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:40:39Z] p4_c02_B_hog2_sc300000_r5 ok sc=300000 probe=2.00 tg=4.29 wall=36.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:40:41Z] pass 4 cell 03 A_idle adaptive: cool wait 0 s, temp 56.2
+[2026-12-05T01:40:50Z] p4_c03_A_idle_adaptive_r1 ok sc=100000 probe=0.00 tg=26.82 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:41:02Z] p4_c03_A_idle_adaptive_r2 ok sc=100000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:41:13Z] p4_c03_A_idle_adaptive_r3 ok sc=100000 probe=0.00 tg=26.87 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:41:25Z] p4_c03_A_idle_adaptive_r4 ok sc=100000 probe=0.00 tg=26.84 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:41:36Z] p4_c03_A_idle_adaptive_r5 ok sc=100000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:41:38Z] pass 4 cell 04 C_intermittent adaptive: cool wait 0 s, temp 52.35
+[2026-12-05T01:41:50Z] p4_c04_C_intermittent_adaptive_r1 ok sc=100000 probe=0.00 tg=20.23 wall=10.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:42:03Z] p4_c04_C_intermittent_adaptive_r2 ok sc=0 probe=1.00 tg=22.92 wall=9.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:42:16Z] p4_c04_C_intermittent_adaptive_r3 ok sc=0 probe=0.60 tg=24.48 wall=10.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:42:28Z] p4_c04_C_intermittent_adaptive_r4 ok sc=0 probe=1.00 tg=23.32 wall=9.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:42:41Z] p4_c04_C_intermittent_adaptive_r5 ok sc=0 probe=1.00 tg=23.4 wall=9.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:42:43Z] pass 4 cell 05 B_hog2 sc0: cool wait 0 s, temp 52.9
+[2026-12-05T01:42:58Z] p4_c05_B_hog2_sc0_r1 ok sc=0 probe=2.00 tg=19.96 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:43:13Z] p4_c05_B_hog2_sc0_r2 ok sc=0 probe=2.00 tg=20.08 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:43:29Z] p4_c05_B_hog2_sc0_r3 ok sc=0 probe=2.00 tg=20.26 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:43:44Z] p4_c05_B_hog2_sc0_r4 ok sc=0 probe=2.00 tg=20.3 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:44:00Z] p4_c05_B_hog2_sc0_r5 ok sc=0 probe=2.00 tg=19.99 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:44:02Z] pass 4 cell 06 A_idle sc10000: cool wait 0 s, temp 55.1
+[2026-12-05T01:44:11Z] p4_c06_A_idle_sc10000_r1 ok sc=10000 probe=0.00 tg=26.24 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:44:23Z] p4_c06_A_idle_sc10000_r2 ok sc=10000 probe=0.00 tg=26.25 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:44:35Z] p4_c06_A_idle_sc10000_r3 ok sc=10000 probe=0.00 tg=26.16 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:44:46Z] p4_c06_A_idle_sc10000_r4 ok sc=10000 probe=0.00 tg=26.27 wall=8.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:44:58Z] p4_c06_A_idle_sc10000_r5 ok sc=10000 probe=0.00 tg=26.27 wall=8.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:45:00Z] pass 4 cell 07 C_intermittent sc0: cool wait 0 s, temp 52.9
+[2026-12-05T01:45:10Z] p4_c07_C_intermittent_sc0_r1 ok sc=0 probe=1.00 tg=22.17 wall=9.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:45:24Z] p4_c07_C_intermittent_sc0_r2 ok sc=0 probe=0.80 tg=24.27 wall=10.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:45:37Z] p4_c07_C_intermittent_sc0_r3 ok sc=0 probe=0.80 tg=24.27 wall=10.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:45:50Z] p4_c07_C_intermittent_sc0_r4 ok sc=0 probe=0.70 tg=24.49 wall=10.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:46:02Z] p4_c07_C_intermittent_sc0_r5 ok sc=0 probe=1.10 tg=22.11 wall=9.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:46:04Z] pass 4 cell 08 B_hog2 adaptive: cool wait 0 s, temp 52.9
+[2026-12-05T01:46:19Z] p4_c08_B_hog2_adaptive_r1 ok sc=0 probe=2.00 tg=20.18 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:46:34Z] p4_c08_B_hog2_adaptive_r2 ok sc=0 probe=2.00 tg=20.48 wall=12.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:46:50Z] p4_c08_B_hog2_adaptive_r3 ok sc=0 probe=2.00 tg=20.22 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:47:05Z] p4_c08_B_hog2_adaptive_r4 ok sc=0 probe=2.00 tg=19.99 wall=12.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:47:21Z] p4_c08_B_hog2_adaptive_r5 ok sc=0 probe=2.00 tg=20.24 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:47:23Z] pass 4 cell 09 C_intermittent sc300000: cool wait 0 s, temp 56.2
+[2026-12-05T01:47:35Z] p4_c09_C_intermittent_sc300000_r1 ok sc=300000 probe=0.00 tg=19.3 wall=11.3 thr=0x0 clk=2400/2400
+[2026-12-05T01:47:50Z] p4_c09_C_intermittent_sc300000_r2 ok sc=300000 probe=0.10 tg=18.36 wall=11.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:48:05Z] p4_c09_C_intermittent_sc300000_r3 ok sc=300000 probe=1.00 tg=14.6 wall=12.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:48:20Z] p4_c09_C_intermittent_sc300000_r4 ok sc=300000 probe=0.00 tg=17.53 wall=11.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:48:34Z] p4_c09_C_intermittent_sc300000_r5 ok sc=300000 probe=0.00 tg=21.46 wall=11.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:48:36Z] pass 4 cell 10 C_intermittent sc1000000: cool wait 0 s, temp 54.0
+[2026-12-05T01:48:52Z] p4_c10_C_intermittent_sc1000000_r1 ok sc=1000000 probe=0.90 tg=13.81 wall=14.3 thr=0x0 clk=2400/2400
+[2026-12-05T01:49:09Z] p4_c10_C_intermittent_sc1000000_r2 ok sc=1000000 probe=0.60 tg=13.74 wall=14.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:49:25Z] p4_c10_C_intermittent_sc1000000_r3 ok sc=1000000 probe=0.40 tg=13.9 wall=12.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:49:39Z] p4_c10_C_intermittent_sc1000000_r4 ok sc=1000000 probe=0.00 tg=26.38 wall=10.4 thr=0x0 clk=2400/2400
+[2026-12-05T01:49:56Z] p4_c10_C_intermittent_sc1000000_r5 ok sc=1000000 probe=0.70 tg=13.8 wall=14.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:49:58Z] pass 4 cell 11 A_idle sc0: cool wait 0 s, temp 51.8
+[2026-12-05T01:50:08Z] p4_c11_A_idle_sc0_r1 ok sc=0 probe=0.00 tg=24.82 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:50:20Z] p4_c11_A_idle_sc0_r2 ok sc=0 probe=0.00 tg=24.85 wall=9.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:50:32Z] p4_c11_A_idle_sc0_r3 ok sc=0 probe=0.00 tg=24.87 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:50:44Z] p4_c11_A_idle_sc0_r4 ok sc=0 probe=0.00 tg=24.86 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:50:56Z] p4_c11_A_idle_sc0_r5 ok sc=0 probe=0.00 tg=24.86 wall=8.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:50:58Z] pass 4 cell 12 B_hog2 sc10000: cool wait 0 s, temp 52.35
+[2026-12-05T01:51:13Z] p4_c12_B_hog2_sc10000_r1 ok sc=10000 probe=2.00 tg=19.06 wall=12.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:51:29Z] p4_c12_B_hog2_sc10000_r2 ok sc=10000 probe=2.00 tg=18.75 wall=13.1 thr=0x0 clk=2400/2400
+[2026-12-05T01:51:45Z] p4_c12_B_hog2_sc10000_r3 ok sc=10000 probe=2.00 tg=18.99 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:52:01Z] p4_c12_B_hog2_sc10000_r4 ok sc=10000 probe=2.00 tg=18.91 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:52:17Z] p4_c12_B_hog2_sc10000_r5 ok sc=10000 probe=2.00 tg=18.86 wall=13.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:52:19Z] pass 4 cell 13 A_idle sc300000: cool wait 0 s, temp 55.65
+[2026-12-05T01:52:28Z] p4_c13_A_idle_sc300000_r1 ok sc=300000 probe=0.00 tg=26.85 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:52:40Z] p4_c13_A_idle_sc300000_r2 ok sc=300000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:52:51Z] p4_c13_A_idle_sc300000_r3 ok sc=300000 probe=0.00 tg=26.91 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:53:03Z] p4_c13_A_idle_sc300000_r4 ok sc=300000 probe=0.00 tg=26.88 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:53:14Z] p4_c13_A_idle_sc300000_r5 ok sc=300000 probe=0.00 tg=26.89 wall=8.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:53:16Z] pass 4 cell 14 C_intermittent sc10000: cool wait 0 s, temp 52.35
+[2026-12-05T01:53:27Z] p4_c14_C_intermittent_sc10000_r1 ok sc=10000 probe=0.00 tg=21.77 wall=9.9 thr=0x0 clk=2400/2400
+[2026-12-05T01:53:40Z] p4_c14_C_intermittent_sc10000_r2 ok sc=10000 probe=0.00 tg=24.19 wall=10.0 thr=0x0 clk=2400/2400
+[2026-12-05T01:53:53Z] p4_c14_C_intermittent_sc10000_r3 ok sc=10000 probe=1.00 tg=24.1 wall=9.6 thr=0x0 clk=2400/2400
+[2026-12-05T01:54:06Z] p4_c14_C_intermittent_sc10000_r4 ok sc=10000 probe=0.50 tg=25.8 wall=9.8 thr=0x0 clk=2400/2400
+[2026-12-05T01:54:19Z] p4_c14_C_intermittent_sc10000_r5 ok sc=10000 probe=1.00 tg=24.93 wall=9.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:54:21Z] pass 4 cell 15 B_hog2 sc1000000: cool wait 0 s, temp 52.9
+[2026-12-05T01:55:54Z] p4_c15_B_hog2_sc1000000_r1 ok sc=1000000 probe=2.00 tg=1.53 wall=91.7 thr=0x0 clk=2400/2400
+[2026-12-05T01:57:29Z] p4_c15_B_hog2_sc1000000_r2 ok sc=1000000 probe=2.00 tg=1.53 wall=91.5 thr=0x0 clk=2400/2400
+[2026-12-05T01:59:04Z] p4_c15_B_hog2_sc1000000_r3 ok sc=1000000 probe=2.00 tg=1.52 wall=92.1 thr=0x0 clk=2400/2400
+[2026-12-05T02:00:39Z] p4_c15_B_hog2_sc1000000_r4 ok sc=1000000 probe=2.00 tg=1.53 wall=91.7 thr=0x0 clk=2400/2400
+[2026-12-05T02:02:13Z] p4_c15_B_hog2_sc1000000_r5 ok sc=1000000 probe=2.00 tg=1.53 wall=91.5 thr=0x0 clk=2400/2400
+[2026-12-05T02:02:15Z] driver end: {"truncated": false, "aborted": null, "runs_attempted_this_session": 300, "end_utc": "2026-12-05T02:02:15Z"}

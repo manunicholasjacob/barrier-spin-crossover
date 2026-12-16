@@ -192,6 +192,7 @@ data/pi-cortex-a76/
   contention-sweep/       external CPU hogs and self-oversubscription
   energy-and-tightened/   PMIC power traces, and a denser contended sweep
   default-comparison/     unset versus explicit spin count, both regimes
+  adaptive-probe/         launch-time load probe against four constants (added in v1.1.0)
 data/laptop-alderlake/
   spin-sweep/             KMP_BLOCKTIME across P-only, E-only and mixed affinity
   ratio-sweep/            core-count ratios from 2P+2E to 2P+8E, and a second model size
@@ -206,8 +207,10 @@ scripts/
   pe_sweep.sh             x86: heterogeneous-core sweep
   hybrid2.sh              x86: core-count ratio sweep and the second model size
   ratio_tables.py         emits the ratio and model-size tables
+  build_adaptive_table.py regenerates the adaptive-probe table from adaptive-probe/results/raw.jsonl
 results/
   TABLES.md               generated output, checked in so the repo reads without running anything
+  table_adaptive.tex      generated adaptive-probe table (LaTeX), checked in
 ```
 
 Each `*.json` file is one `llama-bench` invocation in its own `-o json` form,
@@ -223,6 +226,19 @@ python scripts/make_tables.py > results/TABLES.md
 ```
 
 That needs only the standard library and the files already in this repository.
+
+The adaptive-probe table comes from its own script:
+
+```bash
+python scripts/build_adaptive_table.py data/pi-cortex-a76/adaptive-probe/results results
+```
+
+It recomputes every median from the 300 raw runs and stops if they differ from the
+`cell_medians.csv` the Pi wrote. The probe experiment (`adaptive-probe/`) samples the
+run queue for one second at launch and sets `GOMP_SPINCOUNT` to 0 if it sees competing
+work, else to 100000. It was compared with four constants (0, 10000, 300000, 1000000)
+on an idle Pi 5, with two CPU hogs, and with one hog at 50% duty, over four seeded
+randomized passes. `adaptive-probe/README.txt` and `run.sh` give the details.
 
 To re-run the measurements you need the hardware. The campaign scripts under
 `scripts/` are the ones that actually produced these files, kept as they ran

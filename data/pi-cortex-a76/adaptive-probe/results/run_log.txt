@@ -1,0 +1,10 @@
+[2026-12-05T00:18:13Z] start; host raspberrypi; kernel 6.12.93+rpt-rpi-2712; governor performance; MAX_MIN 360; deadline 2026-12-05T06:06:13Z
+[2026-12-05T00:18:13Z] disk free 7578 MB, MemAvailable 1719 MB, temp temp=46.6'C, throttled throttled=0x0
+[2026-12-05T00:18:13Z] downloading the published model file (397.8 MB) from huggingface.co (FETCH_OK present)
+[2026-12-05T00:18:36Z] model /home/manu/expq/jobs/80_IWAPT_adaptive_spin/model/qwen0.5b-q4km.gguf (published_refetched)
+[2026-12-05T00:18:36Z] governor performance; driver start
+[2026-12-05T02:02:15Z] driver exit 0
+[2026-12-05T02:02:16Z] analysis exit 0; summary at /home/manu/expq/jobs/80_IWAPT_adaptive_spin/results/summary.txt
+[2026-12-05T02:02:16Z] removed the downloaded model (sha256 in model_info.txt)
+[2026-12-05T02:02:16Z] end: DONE
+[2026-12-05T02:02:16Z] cleanup: governor performance; hogs left 0

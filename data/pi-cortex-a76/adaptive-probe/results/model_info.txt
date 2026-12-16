@@ -1,0 +1,1 @@
+file /home/manu/expq/jobs/80_IWAPT_adaptive_spin/model/qwen0.5b-q4km.gguf bytes 397808192 (expected 397808192) sha256 6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653 (expected 6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653)
